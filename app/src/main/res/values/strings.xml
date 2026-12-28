@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ada</string>
+    <string name="accessibility_service_label">Ada adası</string>
+    <string name="accessibility_service_summary">Ekranın üstünde kısa yollar</string>
+    <string name="accessibility_service_description">Ada adasını ekranın üstünde gösterir. Dokununca Nerede, Ekranı oku ve Ayarlar eylemlerini açar. Nerede yazılan sözcüğü erişilebilirlik ağacında arar ve bulunan öğeyi daireyle işaretler. Ekranı oku ekrandaki görünür metni cihazdaki Türkçe sesle okur. Ayarlar şimdilik kısa bir bildirim gösterir.</string>
+</resources>
